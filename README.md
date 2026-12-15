@@ -25,6 +25,6 @@ I built a new Active Directory domain called NMG.com using Windows Server and Ac
 
 ## Key Accomplishments
 * Built NMG.com domain from scratch
-* [Add your second key accomplishment here]
-* [Add your third key accomplishment here]
+* Solved a mock ticket where a user was given the incorrect access.
+* Documented my steps
 
