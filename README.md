@@ -1,11 +1,10 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-[Provide 3 to 5 sentences describing what was broken at Northstar Medical Group. Mention the MSP mismanagement, lack of structure, manual processes, and HIPAA risks that existed before your project.]
+Northstar Medical Group had an improperly managed Active Directory due to the poor management provided by the Managed Service Provider. Employee accounts, departments, and permissions lacked proper organization, making user access difficult to manage. The IT staff relied on manual process when assigning user accounts and information. Which increases the risk of mistakes and unwanted access.
 
 ## Solution Overview
-[Provide 4 to 6 sentences describing what you built and how it solved the problem. Cover the new domain creation, the structural OU design, the security groups, the flat RBAC model, and how user provisioning was secured.]
-
+I built a new Active Directory domain called NMG.com using Windows Server and Active Directory Domain Services. I created four Organizational Units (OUs) for Finance, HR, IT, and Operations to organize employees by department. I created four corresponding security groups to manage departmental access using a flat Role-Based Access Control (RBAC) model using 15 employees. Assigning them to their correct OUs and Security groups to create a more organized and sercure work environment.
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
 
