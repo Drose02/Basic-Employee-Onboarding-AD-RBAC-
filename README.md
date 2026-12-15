@@ -1,10 +1,10 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-The problems in this project about Northstar Medical Group had an improperly managed Active Directory due to the poor management provided by the Managed Service Provider. Employee accounts, departments, and permissions lacked proper organization, making user access difficult to manage. The IT staff relied on manual processes when assigning user accounts and information. Which increases the risk of mistakes and unwanted access. Putting them at HIPPA risk!
+The problem in this project is about Northstar Medical Group had an improperly managed Active Directory due to the poor management provided by the Managed Service Provider. Employee accounts, departments, and permissions lacked proper organization, making user access difficult to manage. The IT staff relied on manual processes when assigning user accounts and information. Which increases the risk of mistakes and unwanted access. Putting them at HIPPA risk!
 
 ## Solution Overview
-I built a new Active Directory domain called NMG.com using Windows Server and Active Directory Domain Services. I created four Organizational Units (OUs) for Finance, HR, IT, and Operations to organize employees by department. I created four corresponding security groups to manage departmental access using a flat Role-Based Access Control (RBAC) model using 15 employees. Assigning them to their correct OUs and Security groups to create a more organized and sercure work environment.
+I built a new Active Directory domain called NMG.com using Windows Server and Active Directory Domain Services. I created four Organizational Units (OUs) for Finance, HR, IT, and Operations to organize employees by department. I created four corresponding security groups to manage departmental access using a flat Role-Based Access Control (RBAC) model using 15 employees. I assigned them to their correct OUs and Security groups to create a more organized and sercure work environment.
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
 
