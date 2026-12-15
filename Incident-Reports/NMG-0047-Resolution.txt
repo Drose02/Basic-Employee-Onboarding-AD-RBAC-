@@ -1,0 +1,10 @@
+Jane's users indentity is unders Operations-user
+Jane was in the operations OU, but she is supposed to be in ht HR OU because she is a HR payroll specialist
+Jane is currently a member of : Operations-Users. She should be a member of the HR-User.
+This issues occurred since Jane was registed and had access to the operations rather than the HR system
+Ticket Number : NMG-0047
+Affected User: kcooper@NMG.com
+Root Cause: Jane having access to operations systems, but she should be with the HR OU group
+
+Fix aaplied: THe fix applied by me was going into the operations OU to take jane cooper out, and go back in and aff her to the HR OU.
+Verfication: I checked the issue was resolved by going to look at the OU and security group to verfit of the change was made for Jane.
