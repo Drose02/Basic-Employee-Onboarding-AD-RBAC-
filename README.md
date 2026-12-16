@@ -6,7 +6,7 @@ The problem in this project is about how Northstar Medical Group had an improper
 ## Solution Overview
 I built a new Active Directory domain called NMG.com using Windows Server and Active Directory Domain Services. I created four Organizational Units (OUs) for Finance, HR, IT, and Operations to organize employees by department. I created four corresponding security groups to manage departmental access using a flat Role-Based Access Control (RBAC) model. I provisioned 15 employee accounts using consistent naming conventions and assigned each user to the appropriate OU and security group. Creating a more organized and secure environment 
 ## Video Walkthrough
-[Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
+https://www.loom.com/share/01976fd1fff94c039c0ab892ec7b39e9
 
 ## Tools Used
 * Windows Server
